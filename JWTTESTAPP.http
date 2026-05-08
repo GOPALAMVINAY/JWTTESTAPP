@@ -1,0 +1,6 @@
+@JWTTESTAPP_HostAddress = http://localhost:5149
+
+GET {{JWTTESTAPP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
